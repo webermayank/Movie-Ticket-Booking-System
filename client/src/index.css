@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #5B4CFF;
+  --color-primary-dark: #4a3de0;
+  --color-primary-light: #7B6FFF;
+  --color-bg-dark: #1C1C2E;
+  --color-bg-page: #F5F5FA;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #1A1A2E;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-occupied: #D1D5DB;
+  --color-success: #22C55E;
+  --color-error: #EF4444;
+
+  --font-family-sans: 'Inter', 'Roboto', system-ui, sans-serif;
+  --font-family-display: 'Roboto', 'Inter', sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 8px 32px rgba(0, 0, 0, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Mobile app container — max 390px, centered */
+#root {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: var(--color-bg-page);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Scrollbar hide for horizontal scroll areas */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Bottom-border only input style */
+.input-underline {
+  border: none;
+  border-bottom: 1.5px solid #E5E7EB;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #1A1A2E;
+  transition: border-color 0.2s;
+}
+.input-underline:focus {
+  border-bottom-color: #5B4CFF;
+}
+.input-underline::placeholder {
+  color: #9CA3AF;
+}
+
+/* Purple button */
+.btn-primary {
+  background-color: #5B4CFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+.btn-primary:hover {
+  background-color: #4a3de0;
+}
+.btn-primary:active {
+  transform: scale(0.98);
+}
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Outline button */
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid #5B4CFF;
+  color: #5B4CFF;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-outline:hover {
+  background-color: #5B4CFF;
+  color: white;
+}
+
+/* Seat grid */
+.seat-available {
+  border: 1.5px solid #6B7280;
+  background: transparent;
+  color: #6B7280;
+}
+.seat-occupied {
+  background: #D1D5DB;
+  border: 1.5px solid #D1D5DB;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
+.seat-selected {
+  background: #5B4CFF;
+  border: 1.5px solid #5B4CFF;
+  color: white;
+}
+.seat-locked {
+  background: #FEF3C7;
+  border: 1.5px solid #F59E0B;
+  color: #92400E;
+  cursor: not-allowed;
+}
+
+/* Progress bar */
+.progress-bar {
+  height: 3px;
+  background: #5B4CFF;
+  width: 100%;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
