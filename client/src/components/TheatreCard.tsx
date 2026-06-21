@@ -8,8 +8,7 @@ interface TheatreCardProps {
   isSelected?: boolean;
 }
 
-export default function TheatreCard({ theatre, format = '2D', onClick, isSelected }: TheatreCardProps) {
-  const price = theatre.basePrice[format];
+export default function TheatreCard({ theatre, onClick, isSelected }: TheatreCardProps) {
 
   return (
     <button

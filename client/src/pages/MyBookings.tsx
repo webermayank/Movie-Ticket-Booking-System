@@ -11,7 +11,7 @@ export default function MyBookingsPage() {
   const [bookings, setBookings] = useState<Booking[]>([]);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<BookingTab>('active');
-  const [cancelling, setCancelling] = useState<string | null>(null);
+
 
   const fetchBookings = async () => {
     try {
@@ -30,7 +30,7 @@ export default function MyBookingsPage() {
 
   const handleCancel = async (bookingId: string) => {
     if (!confirm('Are you sure you want to cancel this booking?')) return;
-    setCancelling(bookingId);
+
     try {
       await bookingApi.cancel(bookingId);
       toast.success('Booking cancelled');
@@ -38,7 +38,7 @@ export default function MyBookingsPage() {
     } catch {
       toast.error('Failed to cancel booking');
     } finally {
-      setCancelling(null);
+
     }
   };
 

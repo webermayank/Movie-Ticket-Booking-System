@@ -95,7 +95,7 @@ const bookingSlice = createSlice({
       state.confirmedBooking = action.payload.booking;
       state.transactionId = action.payload.transactionId;
     },
-    clearBooking(state) {
+    clearBooking() {
       return { ...initialState };
     },
   },

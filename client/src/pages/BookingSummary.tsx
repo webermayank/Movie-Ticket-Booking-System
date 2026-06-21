@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import { useSelector } from 'react-redux';
-import { Monitor, MapPin, Calendar } from 'lucide-react';
+import { MapPin, Calendar } from 'lucide-react';
 import type { RootState } from '../store';
 import PriceSummary from '../components/PriceSummary';
 import BottomNav from '../components/BottomNav';
@@ -12,7 +12,7 @@ export default function BookingSummaryPage() {
 
   const {
     selectedMovie, selectedTheatre, selectedShow, selectedSeats,
-    selectedFormat, selectedDate, pricePerSeat, convenienceFee, total, ticketSubtotal,
+    selectedFormat, selectedDate, pricePerSeat, convenienceFee, total,
   } = useSelector((state: RootState) => state.booking);
 
   if (!selectedMovie || !selectedTheatre || !selectedShow) {

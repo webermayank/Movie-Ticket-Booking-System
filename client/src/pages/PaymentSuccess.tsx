@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
-import { CheckCircle, MapPin, Calendar, Monitor } from 'lucide-react';
+import { CheckCircle, MapPin } from 'lucide-react';
 import QRCode from 'qrcode';
 import type { RootState } from '../store';
 import { clearBooking } from '../store/slices/bookingSlice';

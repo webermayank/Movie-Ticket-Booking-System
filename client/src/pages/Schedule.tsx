@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
-import { MapPin } from 'lucide-react';
+
 import type { RootState } from '../store';
 import { selectTheatre, selectDate } from '../store/slices/bookingSlice';
 import { theatreApi } from '../api';
